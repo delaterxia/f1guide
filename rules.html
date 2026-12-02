@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Основные правила гоночного уик-энда Формулы-1, система очков и типы шин Pirelli.">
+  <title>Правила и шины</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content">Перейти к основному содержимому</a>
+
+  <header>
+    <div>
+      <a href="index.html" aria-label="Формула-1 — главная страница">
+        <span aria-hidden="true">F1</span>
+        <span>Мир Формулы-1</span>
+      </a>
+    </div>
+
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="rules.html" aria-current="page">Правила и шины</a></li>
+        <li><a href="teams.html">Команды и пилоты</a></li>
+        <li><a href="drivers.html">Чемпионат пилотов</a></li>
+        <li><a href="constructors.html">Кубок конструкторов</a></li>
+        <li><a href="schedule.html">Расписание</a></li>
+        <li><a href="quiz.html">Тест</a></li>
+      </ul>
+    </nav>
+
+    <form action="#" method="get" role="search" aria-label="Поиск по сайту">
+      <label for="site-search">Поиск по сайту</label>
+      <input type="search" id="site-search" name="q">
+      <button type="submit">Найти</button>
+      <div id="search-results" aria-live="polite" aria-atomic="true"></div>
+    </form>
+  </header>
+
+  <div>
+    <main id="main-content">
+      <section id="weekend" aria-labelledby="rules-heading">
+        <h1 id="rules-heading">Правила гран-при в Формуле-1</h1>
+        <p>В стандартном формате без спринта гоночные сессии проходят с пятницы по воскресенье. Расписание спринтов определяется заранее, и они не на каждой гонке. В 2026 году - их всего 6.</p>
+
+        <h2>Практики, квалификация и гонка</h2>
+        <ol>
+          <li>
+            <h3>Свободные практики</h3>
+            <p>В обычном уик-энде предусмотрены три тренировочные сессии: две в пятницу и одна в субботу. Команды проверяют настройки болида, оценивают темп и работу шин. Очки чемпионата за практики не начисляются.</p>
+          </li>
+          <li>
+            <h3>Квалификация</h3>
+            <p>Квалификация состоит из последовательных сегментов. По их итогам определяется порядок старта гонки: чем лучше время круга у пилота, тем выше его место в стартовой решётке. Но штрафы, полученные пилотом, могут изменить его стартовую позицию.</p>
+          </li>
+          <li>
+            <h3>Гонка</h3>
+            <p>Пилоты стартуют с решётки. Позиции фиксируются на финише, а итоговая таблица определяется судьями с учётом возможных штрафов. Во время сухой гонки каждый пилот должен использовать как минимум два разных типа сухих шин (сликов).</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="points" aria-labelledby="points-heading">
+        <h2 id="points-heading">Очки за места в гонке</h2>
+        <p>В гонке очки получают первые десять пилотов. Победитель получает 25 очков, десятое место — 1 очко. Остальные места, начиная с 11, получают 0 ночков.</p>
+        <div class="table-wrap">
+          <table>
+            <caption>Очки чемпионата пилотов в зависимости от финиша в Гран-при</caption>
+            <thead>
+              <tr>
+                <th scope="col">Место</th>
+                <th scope="col">Очки</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">1-е</th><td>25</td></tr>
+              <tr><th scope="row">2-е</th><td>18</td></tr>
+              <tr><th scope="row">3-е</th><td>15</td></tr>
+              <tr><th scope="row">4-е</th><td>12</td></tr>
+              <tr><th scope="row">5-е</th><td>10</td></tr>
+              <tr><th scope="row">6-е</th><td>8</td></tr>
+              <tr><th scope="row">7-е</th><td>6</td></tr>
+              <tr><th scope="row">8-е</th><td>4</td></tr>
+              <tr><th scope="row">9-е</th><td>2</td></tr>
+              <tr><th scope="row">10-е</th><td>1</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Спринт имеет отдельную систему начисления очков почти в том же формате: очки получают первые восемь мест, от 8 до 1 очка соответственно.</p>
+      </section>
+
+      <section id="tyres" aria-labelledby="tyres-heading">
+        <h2 id="tyres-heading">Типы шин Pirelli</h2>
+        <p id="tires">Для сухой трассы главный поставщик Pirelli выбирает три состава сликов на каждый этап. Цветная полоса на шине помогает различать, какие шины использует пилот. Шины типа Intermediate и Wet предназначены для влажных и дождевых условий.</p>
+        <ul>
+          <li><strong>Красная полоса - Soft:</strong> самые мягкие, самое лучшее сцепление, но быстрый износ.</li>
+          <li><strong>Жёлтая полоса - Medium:</strong> самый средний и сбалансированный вариант по износу и управляемости.</li>
+          <li><strong>Белая полоса - Hard:</strong> более жесткие для ситуативных ситуаций и трасс.</li>
+          <li><strong>Зелёная полоса - Intermediate:</strong> для влажной трассы без большого количества стоячей воды.</li>
+          <li><strong>Синяя полоса - Wet:</strong> для сильного дождя и трассы с большим количеством воды.</li>
+        </ul>
+
+        <div class="tire-grid">
+          <article class="tire-card">
+            <figure>
+              <img src="images/softs.jpg" alt="Шины Soft">
+            </figure>
+            <h3>Soft</h3>
+            <ul>
+              <li>Даёт высокий уровень сцепления и помогает быстрее проходить круг.</li>
+              <li>Обычно изнашивается быстрее остальных сухих шин.</li>
+            </ul>
+          </article>
+
+          <article class="tire-card">
+            <figure>
+              <img src="images/mediums.jpg" alt="Шины Medium">
+            </figure>
+            <h3>Medium</h3>
+            <ul>
+              <li>Компромисс между сцеплением и износостойкостью.</li>
+              <li>Подходит для широкого диапазона гоночных стратегий.</li>
+            </ul>
+          </article>
+
+          <article class="tire-card">
+            <figure>
+              <img src="images/hards.jpg" alt="Шины Hard">
+            </figure>
+            <h3>Hard</h3>
+            <ul>
+              <li>Более долговечный состав.</li>
+              <li>Уступает мягким шинам по уровню сцепления.</li>
+            </ul>
+          </article>
+
+          <article class="tire-card">
+            <figure>
+              <img src="images/intermediates.jpg" alt="Шины Intermediate">
+            </figure>
+            <h3>Intermediate</h3>
+            <ul>
+              <li>Предназначены для влажного покрытия и малого количества воды.</li>
+              <li>Рисунок протектора отводит воду с поверхности контакта.</li>
+            </ul>
+          </article>
+
+          <article class="tire-card">
+            <figure>
+              <img src="images/wets.jpg" alt="Шины Wet">
+            </figure>
+            <h3>Wet</h3>
+            <ul>
+              <li>Используется в сильный дождь и при большом количестве воды на трассе.</li>
+              <li>Глубокий рисунок протектора рассчитан на эффективный отвод воды.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <aside aria-label="Навигация по странице правил">
+      <h2>Разделы страницы</h2>
+      <nav aria-label="Разделы правил и шин">
+        <ul>
+          <li><a href="#weekend">Гоночный уик-энд</a></li>
+          <li><a href="#points">Начисление очков</a></li>
+          <li><a href="#tyres">Типы шин Pirelli</a></li>
+        </ul>
+      </nav>
+    </aside>
+  </div>
+
+  <footer>
+    <section aria-labelledby="developer-heading">
+      <h2 id="developer-heading">О разработчике</h2>
+      <p><strong>Разработчик:</strong> Леонтьев Максим</p>
+      <p><strong>Email:</strong> <a href="mailto:aitdxn16@gmail.com">aitdxn16@gmail.com</a></p>
+      <p>Информационный веб-портал о чемпионате мира Формулы-1: регламент, составы команд, статистика пилотов и интерактивный тест.</p>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="rules.html">Правила и шины</a></li>
+        <li><a href="teams.html">Команды и пилоты</a></li>
+        <li><a href="drivers.html">Чемпионат пилотов</a></li>
+        <li><a href="constructors.html">Кубок конструкторов</a></li>
+        <li><a href="schedule.html">Расписание</a></li>
+        <li><a href="quiz.html">Тест</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="feedback-heading">
+      <h2 id="feedback-heading">Обратная связь</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="feedback-name">Имя</label>
+          <input type="text" id="feedback-name" name="name" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="feedback-email">Email</label>
+          <input type="email" id="feedback-email" name="email" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="feedback-message">Отзыв или замечание</label>
+          <textarea id="feedback-message" name="message" rows="3" required></textarea>
+        </div>
+        <button type="submit">Отправить</button>
+        <p id="feedback-confirmation" role="status" hidden>Ваше сообщение было отправлено.</p>
+      </form>
+    </section>
+  </footer>
+</body>
+</html>

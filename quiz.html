@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Проверьте свои знания о Формуле-1 в интерактивном тесте.">
+  <title>Тест по Формуле-1</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content">Перейти к основному содержимому</a>
+
+  <header>
+    <div>
+      <a href="index.html" aria-label="Формула-1 главная страница">
+        <span aria-hidden="true">F1</span>
+        <span>Мир Формулы-1</span>
+      </a>
+    </div>
+
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="rules.html">Правила и шины</a></li>
+        <li><a href="teams.html">Команды и пилоты</a></li>
+        <li><a href="drivers.html">Чемпионат пилотов</a></li>
+        <li><a href="constructors.html">Кубок конструкторов</a></li>
+        <li><a href="schedule.html">Расписание</a></li>
+        <li><a href="quiz.html" aria-current="page">Тест</a></li>
+      </ul>
+    </nav>
+
+    <form action="#" method="get" role="search" aria-label="Поиск по сайту">
+      <label for="site-search">Поиск по сайту</label>
+      <input type="search" id="site-search" name="q">
+      <button type="submit">Найти</button>
+      <div id="search-results" aria-live="polite" aria-atomic="true"></div>
+    </form>
+  </header>
+
+  <div>
+    <main id="main-content">
+      <section id="q1-tires" aria-labelledby="q1-heading">
+        <h1 id="q1-heading">1. Соотнесите изображения шин Pirelli с их названиями</h1>
+        <div id="tire-source" class="dnd-source-grid">
+          <div class="dnd-tire-card" tabindex="0" role="button" data-tire="soft">
+            <img src="images/tires/soft.png" alt="Шина с красной полосой" onerror="this.onerror=null;this.src='https://placehold.co/84x84/D32F2F/FFFFFF?text=RED'">
+            <span>Красная полоса</span>
+          </div>
+          <div class="dnd-tire-card" tabindex="0" role="button" data-tire="medium">
+            <img src="images/tires/medium.png" alt="Шина с жёлтой полосой" onerror="this.onerror=null;this.src='https://placehold.co/84x84/F9A825/FFFFFF?text=YELLOW'">
+            <span>Жёлтая полоса</span>
+          </div>
+          <div class="dnd-tire-card" tabindex="0" role="button" data-tire="hard">
+            <img src="images/tires/hard.png" alt="Шина с белой полосой" onerror="this.onerror=null;this.src='https://placehold.co/84x84/64748B/FFFFFF?text=WHITE'">
+            <span>Белая полоса</span>
+          </div>
+          <div class="dnd-tire-card" tabindex="0" role="button" data-tire="intermediate">
+            <img src="images/tires/intermediate.png" alt="Шина с зелёной полосой" onerror="this.onerror=null;this.src='https://placehold.co/84x84/2E7D32/FFFFFF?text=GREEN'">
+            <span>Зелёная полоса</span>
+          </div>
+          <div class="dnd-tire-card" tabindex="0" role="button" data-tire="wet">
+            <img src="images/tires/wet.png" alt="Шина с синей полосой" onerror="this.onerror=null;this.src='https://placehold.co/84x84/1565C0/FFFFFF?text=BLUE'">
+            <span>Синяя полоса</span>
+          </div>
+        </div>
+        <div class="dnd-targets-grid">
+          <div class="drop-zone tire-dropzone" data-target="soft" tabindex="0">
+            <h2>Soft</h2>
+            <div class="drop-slot"></div>
+          </div>
+          <div class="drop-zone tire-dropzone" data-target="medium" tabindex="0">
+            <h2>Medium</h2>
+            <div class="drop-slot"></div>
+          </div>
+          <div class="drop-zone tire-dropzone" data-target="hard" tabindex="0">
+            <h2>Hard</h2>
+            <div class="drop-slot"></div>
+          </div>
+          <div class="drop-zone tire-dropzone" data-target="intermediate" tabindex="0">
+            <h2>Intermediate</h2>
+            <div class="drop-slot"></div>
+          </div>
+          <div class="drop-zone tire-dropzone" data-target="wet" tabindex="0">
+            <h2>Wet</h2>
+            <div class="drop-slot"></div>
+          </div>
+        </div>
+        <button type="button" id="reset-tires-btn" class="btn-secondary">Сбросить расстановку шин</button>
+      </section>
+
+      <section id="q2-aston" aria-labelledby="q2-heading">
+        <h2 id="q2-heading">2. Выберите из списка пилотов команды Aston Martin</h2>
+        <div id="aston-list" class="quiz-checkbox-list">
+          <label><input type="checkbox" name="aston_pilots" value="alonso"> Фернандо Алонсо</label>
+          <label><input type="checkbox" name="aston_pilots" value="hamilton"> Льюис Хэмилтон</label>
+          <label><input type="checkbox" name="aston_pilots" value="stroll"> Лэнс Стролл</label>
+          <label><input type="checkbox" name="aston_pilots" value="gasly"> Пьер Гасли</label>
+          <label><input type="checkbox" name="aston_pilots" value="piastri"> Оскар Пиастри</label>
+          <label><input type="checkbox" name="aston_pilots" value="sainz"> Карлос Сайнс</label>
+        </div>
+      </section>
+
+      <section id="q3-winner" aria-labelledby="q3-heading">
+        <h2 id="q3-heading">3. Впишите фамилию победителя последнего Гран-при</h2>
+        <label for="winner-input">Фамилия победителя</label>
+        <input type="text" id="winner-input" name="last_winner" placeholder="Например: Verstappen" autocomplete="off">
+      </section>
+
+      <section id="q4-finale" aria-labelledby="q4-heading">
+        <h2 id="q4-heading">4. Какая гонка является последней в сезоне?</h2>
+        <label for="finale-select">Выберите гонку</label>
+        <select id="finale-select" name="finale_race">
+          <option value=""></option>
+          <option value="monaco">Монако</option>
+          <option value="azerbaijan">Азербайджан</option>
+          <option value="qatar">Катар</option>
+          <option value="japan">Япония</option>
+          <option value="abudhabi">Абу-Даби</option>
+        </select>
+      </section>
+
+      <section id="q5-teams" aria-labelledby="q5-heading">
+        <h2 id="q5-heading">5. Соотнесите пилотов и их команды</h2>
+        <div class="quiz-match-list">
+          <div>
+            <label for="match-colapinto">Колапинто</label>
+            <select class="match-select" id="match-colapinto" data-pilot="colapinto">
+              <option value=""></option>
+              <option value="redbull">Ред Булл</option>
+              <option value="mclaren">Макларен</option>
+              <option value="alpine">Альпин</option>
+              <option value="ferrari">Феррари</option>
+            </select>
+          </div>
+          <div>
+            <label for="match-verstappen">Ферстаппен</label>
+            <select class="match-select" id="match-verstappen" data-pilot="verstappen">
+              <option value=""></option>
+              <option value="redbull">Ред Булл</option>
+              <option value="mclaren">Макларен</option>
+              <option value="alpine">Альпин</option>
+              <option value="ferrari">Феррари</option>
+            </select>
+          </div>
+          <div>
+            <label for="match-leclerc">Леклер</label>
+            <select class="match-select" id="match-leclerc" data-pilot="leclerc">
+              <option value=""></option>
+              <option value="redbull">Ред Булл</option>
+              <option value="mclaren">Макларен</option>
+              <option value="alpine">Альпин</option>
+              <option value="ferrari">Феррари</option>
+            </select>
+          </div>
+          <div>
+            <label for="match-piastri">Пиастри</label>
+            <select class="match-select" id="match-piastri" data-pilot="piastri">
+              <option value=""></option>
+              <option value="redbull">Ред Булл</option>
+              <option value="mclaren">Макларен</option>
+              <option value="alpine">Альпин</option>
+              <option value="ferrari">Феррари</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <section id="result-section" aria-label="Результаты теста">
+        <button type="button" id="check-quiz-btn">Проверить ответы</button>
+        <div id="quiz-result" class="quiz-result-box" aria-live="polite" hidden>
+          <p id="quiz-score-text" class="quiz-score-label">Правильно выполнено: 0%</p>
+          <div class="progress-track" role="progressbar" id="quiz-progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+            <div id="quiz-progress-bar" class="progress-fill" style="width: 0%;"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside aria-label="Навигация по тесту">
+      <h2>Разделы теста</h2>
+      <nav aria-label="Навигация по вопросам теста">
+        <ul>
+          <li><a href="#q1-tires">Вопрос 1: шины</a></li>
+          <li><a href="#q2-aston">Вопрос 2: Aston Martin</a></li>
+          <li><a href="#q3-winner">Вопрос 3: победитель</a></li>
+          <li><a href="#q4-finale">Вопрос 4: финал сезона</a></li>
+          <li><a href="#q5-teams">Вопрос 5: команды</a></li>
+          <li><a href="#result-section">Результат</a></li>
+        </ul>
+      </nav>
+    </aside>
+  </div>
+
+  <footer>
+    <section aria-labelledby="developer-heading">
+      <h2 id="developer-heading">О разработчике</h2>
+      <p><strong>Разработчик:</strong> Леонтьев Максим</p>
+      <p><strong>Email:</strong> <a href="mailto:aitdxn16@gmail.com">aitdxn16@gmail.com</a></p>
+      <p>Информационный веб-портал о чемпионате мира Формулы-1: регламент, составы команд, статистика пилотов и интерактивный тест.</p>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="rules.html">Правила и шины</a></li>
+        <li><a href="teams.html">Команды и пилоты</a></li>
+        <li><a href="drivers.html">Чемпионат пилотов</a></li>
+        <li><a href="constructors.html">Кубок конструкторов</a></li>
+        <li><a href="schedule.html">Расписание</a></li>
+        <li><a href="quiz.html">Тест</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="feedback-heading">
+      <h2 id="feedback-heading">Обратная связь</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="feedback-name">Имя</label>
+          <input type="text" id="feedback-name" name="name" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="feedback-email">Email</label>
+          <input type="email" id="feedback-email" name="email" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="feedback-message">Отзыв или замечание</label>
+          <textarea id="feedback-message" name="message" rows="3" required></textarea>
+        </div>
+        <button type="submit">Отправить</button>
+        <p id="feedback-confirmation" role="status" hidden>Спасибо! Ваше сообщение отправлено.</p>
+      </form>
+    </section>
+  </footer>
+</body>
+</html>

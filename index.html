@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Новости, правила, команды, пилоты и расписание чемпионата мира Формулы-1.">
+  <title>Главная</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content">Перейти к основному содержимому</a>
+
+  <header>
+    <div>
+      <a href="index.html" aria-label="Формула-1 — главная страница">
+        <span aria-hidden="true">F1</span>
+        <span>Мир Формулы-1</span>
+      </a>
+    </div>
+
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html" aria-current="page">Главная</a></li>
+        <li><a href="rules.html">Правила и шины</a></li>
+        <li><a href="teams.html">Команды и пилоты</a></li>
+        <li><a href="drivers.html">Чемпионат пилотов</a></li>
+        <li><a href="constructors.html">Кубок конструкторов</a></li>
+        <li><a href="schedule.html">Расписание</a></li>
+        <li><a href="quiz.html">Тест</a></li>
+      </ul>
+    </nav>
+
+    <form action="#" method="get" role="search" aria-label="Поиск по сайту">
+      <label for="site-search">Поиск по сайту</label>
+      <input type="search" id="site-search" name="q">
+      <button type="submit">Найти</button>
+      <div id="search-results" aria-live="polite" aria-atomic="true"></div>
+    </form>
+  </header>
+
+  <div>
+    <main id="main-content">
+      <section id="about" aria-labelledby="about-heading">
+        <h1 id="about-heading">Формула-1</h1>
+        <p>Формула-1 представляет собой высший класс международных автогонок на гоночных болидах. В течение сезона команды и пилоты соревнуются на трассах по всему миру, набирая очки в каждом Гран-при и спринтах.</p>
+      </section>
+
+      <section id="facts" aria-labelledby="facts-heading">
+        <h2 id="facts-heading">Интересные факты о Формуле-1</h2>
+
+        <h3>Особенности Формулы-1</h3>
+        <ul>
+          <li>Болиды проектируют с учётом множества факторов: аэродинамики, регламента, силовой установки и т.д.</li>
+          <li>В Формуле-1 проводят самые быстрые пит-стопы, в среднем по 2.5 секунды на каждый.</li>
+          <li>На каждой новой трассе машину настраивают по-новому.</li>
+        </ul>
+
+        <h3>Гоночный уик-энд</h3>
+        <ol>
+          <li>Состоит из трёх этапов. Первый из них - практика, которая позволяет пилотам правильно настроить машину.</li>
+          <li>Следующий этап - квалификация, результаты которой определяют позиции пилотов на стартовой решётке.</li>
+          <li>Самый важный - гонка, результаты которой напрямую влияют на положение в чемпионате</li>
+        </ol>
+      </section>
+
+      <section id="news" aria-labelledby="news-heading">
+        <h2 id="news-heading">Основные моменты</h2>
+        <div>
+          <article>
+            <img src="images/car.jpeg" alt="Болиды Формулы-1">
+            <h3>Подготовка к следующей гонке</h3>
+            <p>Команды изучают особенности трассы и готовят настройки болидов к предстоящему гоночному уик-энду.</p>
+            <a href="schedule.html">Посмотреть расписание</a>
+          </article>
+
+          <article>
+            <img src="images/pitlane.jpg" alt="Гоночная команда работает над болидом в боксах">
+            <h3>Командная работа на пит-лейне</h3>
+            <p>Слаженные действия инженеров и механиков помогают пилотам добиваться результата на трассе.</p>
+            <a href="teams.html">Познакомиться с командами</a>
+          </article>
+
+          <article>
+            <img src="images/race.jpg" alt="Пилот Формулы-1 в шлеме перед стартом гонки">
+            <h3>Борьба за очки чемпионата</h3>
+            <p>Каждый этап сезона может повлиять на положение пилотов и команд в чемпионских зачётах.</p>
+            <a href="drivers.html">Открыть чемпионат пилотов</a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <aside aria-label="Навигация по главной странице">
+      <h2>На этой странице</h2>
+      <nav aria-label="Разделы главной страницы">
+        <ul>
+          <li><a href="#about">О Формуле-1</a></li>
+          <li><a href="#news">Основные моменты</a></li>
+          <li><a href="#facts">Интересные факты о Формуле-1</a></li>
+        </ul>
+      </nav>
+    </aside>
+  </div>
+
+  <footer>
+    <section aria-labelledby="developer-heading">
+      <h2 id="developer-heading">О разработчике</h2>
+      <p><strong>Разработчик:</strong> Леонтьев Максим</p>
+      <p><strong>Email:</strong> <a href="mailto:aitdxn16@gmail.com">aitdxn16@gmail.com</a></p>
+      <p>Информационный веб-портал о чемпионате мира Формулы-1: регламент, составы команд, статистика пилотов и интерактивный тест.</p>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="rules.html">Правила и шины</a></li>
+        <li><a href="teams.html">Команды и пилоты</a></li>
+        <li><a href="drivers.html">Чемпионат пилотов</a></li>
+        <li><a href="constructors.html">Кубок конструкторов</a></li>
+        <li><a href="schedule.html">Расписание</a></li>
+        <li><a href="quiz.html">Тест</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="feedback-heading">
+      <h2 id="feedback-heading">Обратная связь</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="feedback-name">Имя</label>
+          <input type="text" id="feedback-name" name="name" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="feedback-email">Email</label>
+          <input type="email" id="feedback-email" name="email" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="feedback-message">Отзыв или замечание</label>
+          <textarea id="feedback-message" name="message" rows="3" required></textarea>
+        </div>
+        <button type="submit">Отправить</button>
+        <p id="feedback-confirmation" role="status" hidden>Спасибо! Ваше сообщение отправлено.</p>
+      </form>
+    </section>
+  </footer>
+</body>
+</html>

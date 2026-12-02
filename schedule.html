@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Календарь Гран-при Формулы-1 сезона 2026 и избранные автодромы.">
+  <title>Расписание Гран-при</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content">Перейти к основному содержимому</a>
+
+  <header>
+    <div>
+      <a href="index.html" aria-label="Формула-1 — главная страница">
+        <span aria-hidden="true">F1</span>
+        <span>Мир Формулы-1</span>
+      </a>
+    </div>
+
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="rules.html">Правила и шины</a></li>
+        <li><a href="teams.html">Команды и пилоты</a></li>
+        <li><a href="drivers.html">Чемпионат пилотов</a></li>
+        <li><a href="constructors.html">Кубок конструкторов</a></li>
+        <li><a href="schedule.html" aria-current="page">Расписание</a></li>
+        <li><a href="quiz.html">Тест</a></li>
+      </ul>
+    </nav>
+
+    <form action="#" method="get" role="search" aria-label="Поиск по сайту">
+      <label for="site-search">Поиск по сайту</label>
+      <input type="search" id="site-search" name="q">
+      <button type="submit">Найти</button>
+      <div id="search-results" aria-live="polite" aria-atomic="true"></div>
+    </form>
+  </header>
+
+  <div>
+    <main id="main-content">
+      <section id="calendar" aria-labelledby="calendar-heading">
+        <h1 id="calendar-heading">Расписание Гран-при сезона 2026</h1>
+        <p>Календарь обновлён 29 ноября 2026 года: 22 этап завершён.</p>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Календарь чемпионата мира 2026 года</caption>
+            <thead>
+              <tr>
+                <th scope="col">Этап</th>
+                <th scope="col">Гран-при</th>
+                <th scope="col">Даты</th>
+                <th scope="col">Автодром</th>
+                <th scope="col">Статус</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">1</th><td><div class="table-entity"><img class="table-logo" src="images/flags/australia.webp" alt="Флаг Австралии"><span>Австралия</span></div></td><td>6–8 марта</td><td>Albert Park Grand Prix Circuit</td><td>Завершён</td></tr>
+              <tr><th scope="row">2</th><td><div class="table-entity"><img class="table-logo" src="images/flags/china.webp" alt="Флаг Китая"><span>Китай</span></div></td><td>13–15 марта</td><td>Shanghai International Circuit</td><td>Завершён</td></tr>
+              <tr><th scope="row">3</th><td><div class="table-entity"><img class="table-logo" src="images/flags/japan.png" alt="Флаг Японии"><span>Япония</span></div></td><td>27–29 марта</td><td>Suzuka International Racing Course</td><td>Завершён</td></tr>
+              <tr><th scope="row">4</th><td><div class="table-entity"><img class="table-logo" src="images/flags/usa.webp" alt="Флаг США"><span>Майами</span></div></td><td>1–3 мая</td><td>Miami International Autodrome</td><td>Завершён</td></tr>
+              <tr><th scope="row">5</th><td><div class="table-entity"><img class="table-logo" src="images/flags/canada.webp" alt="Флаг Канады"><span>Канада</span></div></td><td>22–24 мая</td><td>Circuit Gilles-Villeneuve</td><td>Завершён</td></tr>
+              <tr><th scope="row">6</th><td><div class="table-entity"><img class="table-logo" src="images/flags/monaco.webp" alt="Флаг Монако"><span>Монако</span></div></td><td>5–7 июня</td><td>Circuit de Monaco</td><td>Завершён</td></tr>
+              <tr><th scope="row">7</th><td><div class="table-entity"><img class="table-logo" src="images/flags/spain.webp" alt="Флаг Испании"><span>Барселона</span></div></td><td>12–14 июня</td><td>Circuit de Barcelona-Catalunya</td><td>Завершён</td></tr>
+              <tr><th scope="row">8</th><td><div class="table-entity"><img class="table-logo" src="images/flags/austria.webp" alt="Флаг Австрии"><span>Австрия</span></div></td><td>26–28 июня</td><td>Red Bull Ring</td><td>Завершён</td></tr>
+              <tr><th scope="row">9</th><td><div class="table-entity"><img class="table-logo" src="images/flags/united_kingdom.webp" alt="Флаг Великобритании"><span>Англия</span></div></td><td>3–5 июля</td><td>Silverstone Circuit</td><td>Завершён</td></tr>
+              <tr><th scope="row">10</th><td><div class="table-entity"><img class="table-logo" src="images/flags/belgium.webp" alt="Флаг Бельгии"><span>Бельгия</span></div></td><td>17–19 июля</td><td>Circuit de Spa-Francorchamps</td><td>Завершён</td></tr>
+              <tr><th scope="row">11</th><td><div class="table-entity"><img class="table-logo" src="images/flags/hungary.webp" alt="Флаг Венгрии"><span>Венгрия</span></div></td><td>24–26 июля</td><td>Hungaroring</td><td>Завершён</td></tr>
+              <tr><th scope="row">12</th><td><div class="table-entity"><img class="table-logo" src="images/flags/netherlands.webp" alt="Флаг Нидерландов"><span>Нидерланды</span></div></td><td>21–23 августа</td><td>Circuit Zandvoort</td><td>Завершён</td></tr>
+              <tr><th scope="row">13</th><td><div class="table-entity"><img class="table-logo" src="images/flags/italy.webp" alt="Флаг Италии"><span>Италия</span></div></td><td>4–6 сентября</td><td>Autodromo Nazionale Monza</td><td>Завершён</td></tr>
+              <tr><th scope="row">14</th><td><div class="table-entity"><img class="table-logo" src="images/flags/spain.webp" alt="Флаг Испании"><span>Испания</span></div></td><td>11–13 сентября</td><td>Madring, Мадрид</td><td>Завершён</td></tr>
+              <tr><th scope="row">15</th><td><div class="table-entity"><img class="table-logo" src="images/flags/azerbaijan.jpg" alt="Флаг Азербайджана"><span>Азербайджан</span></div></td><td>24–26 сентября</td><td>Baku City Circuit</td><td>Завершён</td></tr>
+              <tr><th scope="row">16</th><td><div class="table-entity"><img class="table-logo" src="images/flags/malaysia.png" alt="Флаг Малайзии"><span>Бахрейн (Малайзия)</span></div></td><td>2–4 октября</td><td>Sepang International Circuit</td><td>Завершён, перенесён</td></tr>
+              <tr><th scope="row">17</th><td><div class="table-entity"><img class="table-logo" src="images/flags/singapore.webp" alt="Флаг Сингапура"><span>Сингапур</span></div></td><td>9–11 октября</td><td>Marina Bay Street Circuit</td><td>Завершён</td></tr>
+              <tr><th scope="row">18</th><td><div class="table-entity"><img class="table-logo" src="images/flags/usa.webp" alt="Флаг США"><span>США</span></div></td><td>23–25 октября</td><td>Circuit of The Americas</td><td>Завершён</td></tr>
+              <tr><th scope="row">19</th><td><div class="table-entity"><img class="table-logo" src="images/flags/mexico.webp" alt="Флаг Мексики"><span>Мехико</span></div></td><td>30 октября – 1 ноября</td><td>Autódromo Hermanos Rodríguez</td><td>Завершён</td></tr>
+              <tr><th scope="row">20</th><td><div class="table-entity"><img class="table-logo" src="images/flags/brazil.webp" alt="Флаг Бразилии"><span>Сан-Паулу</span></div></td><td>6–8 ноября</td><td>Autódromo José Carlos Pace</td><td>Завершён</td></tr>
+              <tr><th scope="row">21</th><td><div class="table-entity"><img class="table-logo" src="images/flags/usa.webp" alt="Флаг США"><span>Лас-Вегас</span></div></td><td>19–21 ноября</td><td>Las Vegas Strip Circuit</td><td>Завершён</td></tr>
+              <tr><th scope="row">22</th><td><div class="table-entity"><img class="table-logo" src="images/flags/qatar.webp" alt="Флаг Катара"><span>Катар</span></div></td><td>27–29 ноября</td><td>Lusail International Circuit</td><td>Завершён</td></tr>
+              <tr><th scope="row">23</th><td><div class="table-entity"><img class="table-logo" src="images/flags/uae.png" alt="Флаг ОАЭ"><span>Абу-Даби</span></div></td><td>4–6 декабря</td><td>Yas Marina Circuit</td><td>Предстоит</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="circuits" aria-labelledby="circuits-heading">
+        <h2 id="circuits-heading">Ключевые трассы сезона</h2>
+        <div class="team-grid">
+          <article class="team-card">
+            <img src="images/australiagrandprix.jpg" alt="Заглушка Австралии">
+            <h3>Гран-при Австралии</h3>
+            <p><strong>Автодром:</strong> Albert Park</p>
+            <p><strong>Статус:</strong> Завершён</p>
+          </article>
+
+          <article class="team-card">
+            <img src="images/spaingrandprix.png" alt="Заглушка Мадринга">
+            <h3>Гран-при Испании</h3>
+            <p><strong>Автодром:</strong> Madring</p>
+            <p><strong>Статус:</strong> Завершён</p>
+          </article>
+
+          <article class="team-card">
+            <img src="images/abudhabigrandprix.jpg" alt="Заглушка Абу-Даби">
+            <h3>Гран-при Абу-Даби</h3>
+            <p><strong>Автодром:</strong> Yas Marina Circuit</p>
+            <p><strong>Статус:</strong> Предстоит</p>
+          </article>
+
+        </div>
+      </section>
+    </main>
+
+    <aside aria-label="Навигация по расписанию">
+      <h2>Разделы страницы</h2>
+      <nav aria-label="Разделы расписания">
+        <ul>
+          <li><a href="#calendar">Календарь этапов</a></li>
+          <li><a href="#circuits">Ключевые трассы</a></li>
+        </ul>
+      </nav>
+    </aside>
+  </div>
+
+  <footer>
+    <section aria-labelledby="developer-heading">
+      <h2 id="developer-heading">О разработчике</h2>
+      <p><strong>Разработчик:</strong> Леонтьев Максим</p>
+      <p><strong>Email:</strong> <a href="mailto:aitdxn16@gmail.com">aitdxn16@gmail.com</a></p>
+      <p>Информационный веб-портал о чемпионате мира Формулы-1: регламент, составы команд, статистика пилотов и интерактивный тест.</p>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="rules.html">Правила и шины</a></li>
+        <li><a href="teams.html">Команды и пилоты</a></li>
+        <li><a href="drivers.html">Чемпионат пилотов</a></li>
+        <li><a href="constructors.html">Кубок конструкторов</a></li>
+        <li><a href="schedule.html">Расписание</a></li>
+        <li><a href="quiz.html">Тест</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="feedback-heading">
+      <h2 id="feedback-heading">Обратная связь</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="feedback-name">Имя</label>
+          <input type="text" id="feedback-name" name="name" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="feedback-email">Email</label>
+          <input type="email" id="feedback-email" name="email" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="feedback-message">Отзыв или замечание</label>
+          <textarea id="feedback-message" name="message" rows="3" required></textarea>
+        </div>
+        <button type="submit">Отправить</button>
+        <p id="feedback-confirmation" role="status" hidden>Спасибо! Ваше сообщение отправлено.</p>
+      </form>
+    </section>
+  </footer>
+</body>
+</html>

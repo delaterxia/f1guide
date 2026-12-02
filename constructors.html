@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Кубок конструкторов Формулы-1 сезона 2026: очки и подиумы команд.">
+  <title>Кубок конструкторов</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a href="#main-content">Перейти к основному содержимому</a>
+
+  <header>
+    <div>
+      <a href="index.html" aria-label="Формула-1 — главная страница">
+        <span aria-hidden="true">F1</span>
+        <span>Мир Формулы-1</span>
+      </a>
+    </div>
+
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="rules.html">Правила и шины</a></li>
+        <li><a href="teams.html">Команды и пилоты</a></li>
+        <li><a href="drivers.html">Чемпионат пилотов</a></li>
+        <li><a href="constructors.html" aria-current="page">Кубок конструкторов</a></li>
+        <li><a href="schedule.html">Расписание</a></li>
+        <li><a href="quiz.html">Тест</a></li>
+      </ul>
+    </nav>
+
+    <form action="#" method="get" role="search" aria-label="Поиск по сайту">
+      <label for="site-search">Поиск по сайту</label>
+      <input type="search" id="site-search" name="q">
+      <button type="submit">Найти</button>
+      <div id="search-results" aria-live="polite" aria-atomic="true"></div>
+    </form>
+  </header>
+
+  <div>
+    <main id="main-content">
+      <section id="standings" aria-labelledby="standings-heading">
+        <h1 id="standings-heading">Кубок конструкторов 2026</h1>
+        <p>Положение после Гран-при Катара, состоявшегося 29 ноября 2026 года.</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">Позиция</th>
+                <th scope="col">Команда</th>
+                <th scope="col">Очки</th>
+                <th scope="col">Подиумы</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">1</th><td><div class="table-entity"><img class="table-logo" src="images/teams/mercedes.webp" alt="Логотип Mercedes"><span>Mercedes</span></div></td><td>709</td><td>26</td></tr>
+              <tr><th scope="row">2</th><td><div class="table-entity"><img class="table-logo" src="images/teams/ferrari.png" alt="Логотип Ferrari"><span>Ferrari</span></div></td><td>531</td><td>13</td></tr>
+              <tr><th scope="row">3</th><td><div class="table-entity"><img class="table-logo" src="images/teams/red_bull.webp" alt="Логотип Red Bull Racing"><span>Red Bull Racing</span></div></td><td>456</td><td>16</td></tr>
+              <tr><th scope="row">4</th><td><div class="table-entity"><img class="table-logo" src="images/teams/mclaren.png" alt="Логотип McLaren"><span>McLaren</span></div></td><td>456</td><td>11</td></tr>
+              <tr><th scope="row">5</th><td><div class="table-entity"><img class="table-logo" src="images/teams/racing_bulls.png" alt="Логотип Racing Bulls"><span>Racing Bulls</span></div></td><td>116</td><td>0</td></tr>
+              <tr><th scope="row">6</th><td><div class="table-entity"><img class="table-logo" src="images/teams/alpine.png" alt="Логотип Alpine"><span>Alpine</span></div></td><td>87</td><td>0</td></tr>
+              <tr><th scope="row">7</th><td><div class="table-entity"><img class="table-logo" src="images/teams/haas.png" alt="Логотип Haas"><span>Haas</span></div></td><td>31</td><td>0</td></tr>
+              <tr><th scope="row">8</th><td><div class="table-entity"><img class="table-logo" src="images/teams/audi.webp" alt="Логотип Audi"><span>Audi</span></div></td><td>29</td><td>0</td></tr>
+              <tr><th scope="row">9</th><td><div class="table-entity"><img class="table-logo" src="images/teams/williams.png" alt="Логотип Williams"><span>Williams</span></div></td><td>16</td><td>0</td></tr>
+              <tr><th scope="row">10</th><td><div class="table-entity"><img class="table-logo" src="images/teams/aston_martin.png" alt="Логотип Aston Martin"><span>Aston Martin</span></div></td><td>7</td><td>0</td></tr>
+              <tr><th scope="row">11</th><td><div class="table-entity"><img class="table-logo" src="images/teams/cadillac.png" alt="Логотип Cadillac"><span>Cadillac</span></div></td><td>0</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <aside aria-label="Навигация по Кубку конструкторов">
+      <h2>Разделы страницы</h2>
+      <nav aria-label="Разделы Кубка конструкторов">
+        <ul>
+          <li><a href="#standings">Таблица команд</a></li>
+          <li><a href="#podiums">Подиумы</a></li>
+        </ul>
+      </nav>
+    </aside>
+  </div>
+
+  <footer>
+    <section aria-labelledby="developer-heading">
+      <h2 id="developer-heading">О разработчике</h2>
+      <p><strong>Разработчик:</strong> Леонтьев Максим</p>
+      <p><strong>Email:</strong> <a href="mailto:aitdxn16@gmail.com">aitdxn16@gmail.com</a></p>
+      <p>Информационный веб-портал о чемпионате мира Формулы-1: регламент, составы команд, статистика пилотов и интерактивный тест.</p>
+      <ul>
+        <li><a href="index.html">Главная</a></li>
+        <li><a href="rules.html">Правила и шины</a></li>
+        <li><a href="teams.html">Команды и пилоты</a></li>
+        <li><a href="drivers.html">Чемпионат пилотов</a></li>
+        <li><a href="constructors.html">Кубок конструкторов</a></li>
+        <li><a href="schedule.html">Расписание</a></li>
+        <li><a href="quiz.html">Тест</a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="feedback-heading">
+      <h2 id="feedback-heading">Обратная связь</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="feedback-name">Имя</label>
+          <input type="text" id="feedback-name" name="name" autocomplete="name" required>
+        </div>
+        <div>
+          <label for="feedback-email">Email</label>
+          <input type="email" id="feedback-email" name="email" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="feedback-message">Отзыв или замечание</label>
+          <textarea id="feedback-message" name="message" rows="3" required></textarea>
+        </div>
+        <button type="submit">Отправить</button>
+        <p id="feedback-confirmation" role="status" hidden>Спасибо! Ваше сообщение отправлено.</p>
+      </form>
+    </section>
+  </footer>
+</body>
+</html>
